@@ -1,0 +1,98 @@
+{
+  "judul": "TABEL INDIKATOR FERTILITAS TOTAL/TFR | SETIAP KABUPATEN/KOTA WILAYAH PROVINSI KALIMANTAN SELATAN | TAHUN 2025",
+  "tahun": "2025",
+  "sumber": "Pendataan Keluarga 25",
+  "rows": [
+    {
+      "no": "1",
+      "wilayah": "KABUPATEN TANAH LAUT",
+      "nilai": "2.2",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "2",
+      "wilayah": "KABUPATEN KOTABARU",
+      "nilai": "2.36",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "3",
+      "wilayah": "KABUPATEN BANJAR",
+      "nilai": "2.27",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "4",
+      "wilayah": "KABUPATEN BARITO KUALA",
+      "nilai": "2.34",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "5",
+      "wilayah": "KABUPATEN TAPIN",
+      "nilai": "2.17",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "6",
+      "wilayah": "KABUPATEN HULU SUNGAI SELATAN",
+      "nilai": "2.3",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "7",
+      "wilayah": "KABUPATEN HULU SUNGAI TENGAH",
+      "nilai": "2.3",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "8",
+      "wilayah": "KABUPATEN HULU SUNGAI UTARA",
+      "nilai": "2.39",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "9",
+      "wilayah": "KABUPATEN TABALONG",
+      "nilai": "2.18",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "10",
+      "wilayah": "KABUPATEN TANAH BUMBU",
+      "nilai": "2.41",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "11",
+      "wilayah": "KABUPATEN BALANGAN",
+      "nilai": "2.31",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "12",
+      "wilayah": "KOTA BANJARMASIN",
+      "nilai": "2.15",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    },
+    {
+      "no": "13",
+      "wilayah": "KOTA BANJARBARU",
+      "nilai": "2.06",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25"
+    }
+  ]
+}

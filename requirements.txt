@@ -1,0 +1,15 @@
+# Core scraping engine (HTTP + browser fetchers + parser)
+scrapling[fetchers]>=0.5.3
+
+# Reading the optional .xls exports served by some /data/*.php endpoints
+xlrd>=2.0.1
+openpyxl>=3.1.0
+
+# Analisis & visualisasi matriks (data/analysis)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+
+# NOTE: browser engines are installed separately with:
+#   scrapling install
+# HTTP-only scraping (all of this site's endpoints) does NOT need a browser.

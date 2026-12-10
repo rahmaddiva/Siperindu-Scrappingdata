@@ -1,0 +1,341 @@
+{
+  "n_observasi": 3093,
+  "n_indikator": 49,
+  "n_wilayah": 13,
+  "indikator_dipakai_indeks": 38,
+  "periode_tahun": [
+    2010,
+    2026
+  ],
+  "peringkat_komposit": [
+    {
+      "peringkat": 1,
+      "wilayah": "KOTA BANJARBARU",
+      "indeks_komposit": 0.785440414533072,
+      "jumlah_indikator_dipakai": 37
+    },
+    {
+      "peringkat": 2,
+      "wilayah": "KABUPATEN TABALONG",
+      "indeks_komposit": 0.7059991164709118,
+      "jumlah_indikator_dipakai": 38
+    },
+    {
+      "peringkat": 3,
+      "wilayah": "KABUPATEN BALANGAN",
+      "indeks_komposit": 0.6325338170518102,
+      "jumlah_indikator_dipakai": 38
+    },
+    {
+      "peringkat": 4,
+      "wilayah": "KABUPATEN TANAH LAUT",
+      "indeks_komposit": 0.6018394845000706,
+      "jumlah_indikator_dipakai": 38
+    },
+    {
+      "peringkat": 5,
+      "wilayah": "KABUPATEN HULU SUNGAI UTARA",
+      "indeks_komposit": 0.5321627591284023,
+      "jumlah_indikator_dipakai": 38
+    },
+    {
+      "peringkat": 6,
+      "wilayah": "KABUPATEN TANAH BUMBU",
+      "indeks_komposit": 0.5252862978050136,
+      "jumlah_indikator_dipakai": 37
+    },
+    {
+      "peringkat": 7,
+      "wilayah": "KOTA BANJARMASIN",
+      "indeks_komposit": 0.5221949319402032,
+      "jumlah_indikator_dipakai": 38
+    },
+    {
+      "peringkat": 8,
+      "wilayah": "KABUPATEN TAPIN",
+      "indeks_komposit": 0.5106725072082525,
+      "jumlah_indikator_dipakai": 38
+    },
+    {
+      "peringkat": 9,
+      "wilayah": "KABUPATEN HULU SUNGAI SELATAN",
+      "indeks_komposit": 0.5005800106728875,
+      "jumlah_indikator_dipakai": 38
+    },
+    {
+      "peringkat": 10,
+      "wilayah": "KABUPATEN HULU SUNGAI TENGAH",
+      "indeks_komposit": 0.4800813876977638,
+      "jumlah_indikator_dipakai": 37
+    },
+    {
+      "peringkat": 11,
+      "wilayah": "KABUPATEN BANJAR",
+      "indeks_komposit": 0.45069166128721827,
+      "jumlah_indikator_dipakai": 37
+    },
+    {
+      "peringkat": 12,
+      "wilayah": "KABUPATEN BARITO KUALA",
+      "indeks_komposit": 0.3914437052098366,
+      "jumlah_indikator_dipakai": 38
+    },
+    {
+      "peringkat": 13,
+      "wilayah": "KABUPATEN KOTABARU",
+      "indeks_komposit": 0.3593688891767314,
+      "jumlah_indikator_dipakai": 38
+    }
+  ],
+  "indeks_komposit_berbobot_pilar": {
+    "bobot_pilar": {
+      "Pengelolaan Kuantitas Penduduk": 0.22,
+      "Peningkatan Kualitas Penduduk": 0.28,
+      "Pembangunan Keluarga": 0.25,
+      "Penataan Persebaran & Pengarahan Mobilitas Penduduk": 0.13,
+      "Penataan Administrasi Kependudukan": 0.12
+    },
+    "bobot_dasar": "Interpretasi prioritas Renstra Kemendukbangga/BKKBN 2025-2029 & Asta Cita 4/6; BUKAN bobot resmi.",
+    "rasional_bobot": {
+      "Pengelolaan Kuantitas Penduduk": "Sasaran Strategis 2 (menurunkan ASFR 15-19) & 4 (efektivitas KB/Kespro: unmet need, proporsi kebutuhan KB terpenuhi) - inti mandat pengendalian penduduk BKKBN.",
+      "Peningkatan Kualitas Penduduk": "Asta Cita 4 (penguatan SDM, pendidikan, kesehatan, kesetaraan gender) & Asta Cita 6 (pengurangan kemiskinan); pilar dengan cakupan indikator terluas.",
+      "Pembangunan Keluarga": "Sasaran Strategis 1 (indeks iBangga) - mandat utama Kemendukbangga/BKKBN 2025-2029.",
+      "Penataan Persebaran & Pengarahan Mobilitas Penduduk": "Pilar pendukung; indikator terbatas/tidak langsung (kepadatan, migrasi).",
+      "Penataan Administrasi Kependudukan": "Fondasi/enabler (akta kelahiran/nikah/kematian, data kependudukan) yang menopang pilar lain."
+    },
+    "pilar_dipakai": [
+      "Pengelolaan Kuantitas Penduduk",
+      "Peningkatan Kualitas Penduduk",
+      "Pembangunan Keluarga",
+      "Penataan Persebaran & Pengarahan Mobilitas Penduduk",
+      "Penataan Administrasi Kependudukan"
+    ],
+    "indikator_komposit_dikeluarkan": [
+      "30",
+      "31",
+      "43",
+      "52",
+      "55"
+    ],
+    "peringkat_bobot_bkkbn": [
+      {
+        "peringkat": 1,
+        "wilayah": "KOTA BANJARBARU",
+        "indeks_komposit_pilar": 0.7481053483783292,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 1,
+        "delta_peringkat": 0
+      },
+      {
+        "peringkat": 2,
+        "wilayah": "KABUPATEN TABALONG",
+        "indeks_komposit_pilar": 0.6962160490997404,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 3,
+        "delta_peringkat": 1
+      },
+      {
+        "peringkat": 3,
+        "wilayah": "KABUPATEN BALANGAN",
+        "indeks_komposit_pilar": 0.6600764429129742,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 2,
+        "delta_peringkat": -1
+      },
+      {
+        "peringkat": 4,
+        "wilayah": "KABUPATEN HULU SUNGAI UTARA",
+        "indeks_komposit_pilar": 0.5708016026413343,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 4,
+        "delta_peringkat": 0
+      },
+      {
+        "peringkat": 5,
+        "wilayah": "KABUPATEN TANAH LAUT",
+        "indeks_komposit_pilar": 0.5620984316496599,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 6,
+        "delta_peringkat": 1
+      },
+      {
+        "peringkat": 6,
+        "wilayah": "KABUPATEN TANAH BUMBU",
+        "indeks_komposit_pilar": 0.5371583592017204,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 8,
+        "delta_peringkat": 2
+      },
+      {
+        "peringkat": 7,
+        "wilayah": "KABUPATEN TAPIN",
+        "indeks_komposit_pilar": 0.5339143086599233,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 5,
+        "delta_peringkat": -2
+      },
+      {
+        "peringkat": 8,
+        "wilayah": "KABUPATEN HULU SUNGAI SELATAN",
+        "indeks_komposit_pilar": 0.5149667966461462,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 7,
+        "delta_peringkat": -1
+      },
+      {
+        "peringkat": 9,
+        "wilayah": "KOTA BANJARMASIN",
+        "indeks_komposit_pilar": 0.4407129447867243,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 9,
+        "delta_peringkat": 0
+      },
+      {
+        "peringkat": 10,
+        "wilayah": "KABUPATEN HULU SUNGAI TENGAH",
+        "indeks_komposit_pilar": 0.41051968500253994,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 10,
+        "delta_peringkat": 0
+      },
+      {
+        "peringkat": 11,
+        "wilayah": "KABUPATEN BANJAR",
+        "indeks_komposit_pilar": 0.37535106686370234,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 11,
+        "delta_peringkat": 0
+      },
+      {
+        "peringkat": 12,
+        "wilayah": "KABUPATEN KOTABARU",
+        "indeks_komposit_pilar": 0.35243352834186226,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 12,
+        "delta_peringkat": 0
+      },
+      {
+        "peringkat": 13,
+        "wilayah": "KABUPATEN BARITO KUALA",
+        "indeks_komposit_pilar": 0.35004063068265023,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan",
+        "peringkat_sama_bobot": 13,
+        "delta_peringkat": 0
+      }
+    ],
+    "peringkat_bobot_sama": [
+      {
+        "peringkat": 1,
+        "wilayah": "KOTA BANJARBARU",
+        "indeks_komposit_pilar": 0.7205223194198354,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 2,
+        "wilayah": "KABUPATEN BALANGAN",
+        "indeks_komposit_pilar": 0.6801962604777049,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 3,
+        "wilayah": "KABUPATEN TABALONG",
+        "indeks_komposit_pilar": 0.677090644813479,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 4,
+        "wilayah": "KABUPATEN HULU SUNGAI UTARA",
+        "indeks_komposit_pilar": 0.5868268677722184,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 5,
+        "wilayah": "KABUPATEN TAPIN",
+        "indeks_komposit_pilar": 0.5656064424473322,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 6,
+        "wilayah": "KABUPATEN TANAH LAUT",
+        "indeks_komposit_pilar": 0.5639955958637701,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 7,
+        "wilayah": "KABUPATEN HULU SUNGAI SELATAN",
+        "indeks_komposit_pilar": 0.5454973876255566,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 8,
+        "wilayah": "KABUPATEN TANAH BUMBU",
+        "indeks_komposit_pilar": 0.543068825852656,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 9,
+        "wilayah": "KOTA BANJARMASIN",
+        "indeks_komposit_pilar": 0.4358217556598073,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 10,
+        "wilayah": "KABUPATEN HULU SUNGAI TENGAH",
+        "indeks_komposit_pilar": 0.40138441934757035,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 11,
+        "wilayah": "KABUPATEN BANJAR",
+        "indeks_komposit_pilar": 0.3573037105661785,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 12,
+        "wilayah": "KABUPATEN KOTABARU",
+        "indeks_komposit_pilar": 0.34168937522057496,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      },
+      {
+        "peringkat": 13,
+        "wilayah": "KABUPATEN BARITO KUALA",
+        "indeks_komposit_pilar": 0.339835061235526,
+        "jumlah_pilar": 5,
+        "pilar_dipakai": "Pengelolaan Kuantitas Penduduk;Peningkatan Kualitas Penduduk;Pembangunan Keluarga;Penataan Persebaran & Pengarahan Mobilitas Penduduk;Penataan Administrasi Kependudukan"
+      }
+    ]
+  },
+  "catatan_metodologi": [
+    "Nilai terbaru per indikator dipakai untuk perbandingan antar-wilayah.",
+    "Normalisasi min-max antar 13 wilayah; indikator 'lower is better' dibalik.",
+    "Indeks komposit BERBOBOT PILAR BKKBN = rata-rata berbobot skor sub-pilar (5 pilar).",
+    "Bobot pilar mengikuti prioritas Renstra Kemendukbangga/BKKBN 2025-2029 (interpretasi; tidak resmi).",
+    "Indikator turunan lintas-pilar (IPM/IPG/IDG/IPBK) dikeluarkan dari sub-skor pilar.",
+    "Disertakan juga indeks bobot-sama (pilar) & sama-bobot per indikator (v1) sebagai pembanding."
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "provinsi": "63",
+  "indikator_diproses": 57,
+  "tugas_total": 967,
+  "tugas_selesai": 967,
+  "observasi": 3093,
+  "wilayah": 13,
+  "kolom_wide": 238,
+  "errors": [],
+  "per_indikator": {
+    "4": {
+      "indikator": "JUMLAH PENDUDUK",
+      "rows": 39,
+      "tahun": [
+        "2010",
+        "2020",
+        "2023"
+      ]
+    },
+    "5": {
+      "indikator": "LAJU PERTUMBUHAN PENDUDUK",
+      "rows": 26,
+      "tahun": [
+        "2010",
+        "2020"
+      ]
+    },
+    "6": {
+      "indikator": "RASIO JENIS KELAMIN",
+      "rows": 65,
+      "tahun": [
+        "2010",
+        "2020",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "7": {
+      "indikator": "RASIO KETERGANTUNGAN",
+      "rows": 65,
+      "tahun": [
+        "2010",
+        "2020",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "8": {
+      "indikator": "PROPORSI PENDUDUK LANSIA (USIA 60 TAHUN KEATAS)",
+      "rows": 39,
+      "tahun": [
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "9": {
+      "indikator": "FERTILITAS TOTAL/TFR",
+      "rows": 52,
+      "tahun": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "10": {
+      "indikator": "ASFR 15-19",
+      "rows": 52,
+      "tahun": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "11": {
+      "indikator": "TAHAPAN BONUS DEMOGRAFI",
+      "rows": 39,
+      "tahun": [
+        "2010",
+        "2020",
+        "2023"
+      ]
+    },
+    "12": {
+      "indikator": "ANGKA PEMAKAIAN KONTRASEPSI MODERN CPR",
+      "rows": 52,
+      "tahun": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "13": {
+      "indikator": "PREVALENSI PEMAKAIAN MKJP",
+      "rows": 52,
+      "tahun": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "14": {
+      "indikator": "UNMET NEED",
+      "rows": 52,
+      "tahun": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "15": {
+      "indikator": "MEDIAN UMUR KAWIN PERTAMA",
+      "rows": 52,
+      "tahun": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "16": {
+      "indikator": "DCR (ANGKA PUTUS PAKAI KB)",
+      "rows": 13,
+      "tahun": [
+        "2025"
+      ]
+    },
+    "17": {
+      "indikator": "ANGKA HARAPAN HIDUP",
+      "rows": 208,
+      "tahun": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "19": {
+      "indikator": "ANGKA KEMATIAN BAYI",
+      "rows": 26,
+      "tahun": [
+        "2022",
+        "2025"
+      ]
+    },
+    "20": {
+      "indikator": "PREVALENSI STUNTING (PENDEK DAN SANGAT PENDEK) PADA BALITA (%)",
+      "rows": 78,
+      "tahun": [
+        "2018",
+        "2019",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "23": {
+      "indikator": "PARTISIPASI SEKOLAH 7-12",
+      "rows": 26,
+      "tahun": [
+        "2023",
+        "2024"
+      ]
+    },
+    "24": {
+      "indikator": "PARTISIPASI SEKOLAH 13-15",
+      "rows": 26,
+      "tahun": [
+        "2023",
+        "2024"
+      ]
+    },
+    "25": {
+      "indikator": "PARTISIPASI SEKOLAH 16-18",
+      "rows": 13,
+      "tahun": [
+        "2023"
+      ]
+    },
+    "26": {
+      "indikator": "RATA-RATA LAMA SEKOLAH PENDUDUK USIA 25 TAHUN KEATAS",
+      "rows": 195,
+      "tahun": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "28": {
+      "indikator": "TINGKAT PENGANGGURAN TERBUKA",
+      "rows": 78,
+      "tahun": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "29": {
+      "indikator": "GINI RATIO",
+      "rows": 26,
+      "tahun": [
+        "2024",
+        "2025"
+      ]
+    },
+    "30": {
+      "indikator": "INDEKS PEMBANGUNAN GENDER",
+      "rows": 182,
+      "tahun": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "31": {
+      "indikator": "INDEKS PEMBERDAYAAN GENDER",
+      "rows": 182,
+      "tahun": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "32": {
+      "indikator": "PERSENTASE PEREMPUAN DI PARLEMEN",
+      "rows": 208,
+      "tahun": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "33": {
+      "indikator": "RUMAH TANGGA DENGANAAKSES HUNIAN LAYAK, TERJANGKAU, DAN BERKELANJUTAN",
+      "rows": 78,
+      "tahun": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "34": {
+      "indikator": "AKSES TERHADAP AIR MINUM LAYAK",
+      "rows": 52,
+      "tahun": [
+        "2020",
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "35": {
+      "indikator": "TINGKAT KEMISKINAN",
+      "rows": 194,
+      "tahun": [
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "36": {
+      "indikator": "PERSENTASE PENDUDUK MISKIN EKSTREM",
+      "rows": 39,
+      "tahun": [
+        "2021",
+        "2022",
+        "2023"
+      ]
+    },
+    "37": {
+      "indikator": "PERSENTASE PENDUDUK PERKOTAAN (URBANISASI)",
+      "rows": 39,
+      "tahun": [
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "38": {
+      "indikator": "KEPADATAN PENDUDUK",
+      "rows": 26,
+      "tahun": [
+        "2010",
+        "2020"
+      ]
+    },
+    "39": {
+      "indikator": "MIGRASI RISEN NETTO",
+      "rows": 13,
+      "tahun": [
+        "2022"
+      ]
+    },
+    "40": {
+      "indikator": "MIGRASI SEUMUR HIDUP NETTO",
+      "rows": 13,
+      "tahun": [
+        "2022"
+      ]
+    },
+    "42": {
+      "indikator": "CAKUPAN AKTA KELAHIRAN (USIA 0-17 TAHUN)",
+      "rows": 52,
+      "tahun": [
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "43": {
+      "indikator": "INDEKS PEMBANGUNAN MANUSIA (IPM)",
+      "rows": 208,
+      "tahun": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "44": {
+      "indikator": "ANGKA KEMATIAN BALITA",
+      "rows": 26,
+      "tahun": [
+        "2022",
+        "2025"
+      ]
+    },
+    "45": {
+      "indikator": "INDEKS PEMBANGUNAN KELUARGA (IBANGGA)",
+      "rows": 65,
+      "tahun": [
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ]
+    },
+    "46": {
+      "indikator": "ANGKA KELAHIRAN KASAR",
+      "rows": 13,
+      "tahun": [
+        "2022"
+      ]
+    },
+    "47": {
+      "indikator": "AKSES TERHADAP SANITASI LAYAK",
+      "rows": 65,
+      "tahun": [
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "49": {
+      "indikator": "CAKUPAN AKTA NIKAH",
+      "rows": 26,
+      "tahun": [
+        "2022",
+        "2023"
+      ]
+    },
+    "50": {
+      "indikator": "CAKUPAN JAMINAN KESEHATAN",
+      "rows": 52,
+      "tahun": [
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "51": {
+      "indikator": "IKIK (INDEKS KEPEDULIAN TERHADAP ISU KEPENDUDUKAN)",
+      "rows": 26,
+      "tahun": [
+        "2023",
+        "2025"
+      ]
+    },
+    "52": {
+      "indikator": "INDEKS PEMBANGUNAN BERWAWASAN KEPENDUDUKAN (IPBK) REFORMULASI",
+      "rows": 104,
+      "tahun": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024",
+        "2025",
+        "2026"
+      ]
+    },
+    "53": {
+      "indikator": "INDEKS LANSIA BERDAYA",
+      "rows": 13,
+      "tahun": [
+        "2025"
+      ]
+    },
+    "54": {
+      "indikator": "INDEKS KERENTANAN KELUARGA",
+      "rows": 13,
+      "tahun": [
+        "2025"
+      ]
+    },
+    "55": {
+      "indikator": "INDEKS PEMBANGUNAN BERWAWASAN KEPENDUDUKAN (IPBK)",
+      "rows": 78,
+      "tahun": [
+        "2019",
+        "2020",
+        "2021",
+        "2022",
+        "2023",
+        "2024"
+      ]
+    },
+    "56": {
+      "indikator": "PROPORSI KEBUTUHAN KB YANG TERPENUHI MENURUT ALAT/CARA KB MODERN",
+      "rows": 13,
+      "tahun": [
+        "2025"
+      ]
+    },
+    "70": {
+      "indikator": "PERSENTASE KAMPUNG KELUARGA BERKUALITAS MANDIRI",
+      "rows": 26,
+      "tahun": [
+        "2024",
+        "2025"
+      ]
+    },
+    "71": {
+      "indikator": "CAKUPAN (PERSENTASE) KEPEMILIKAN AKTA KELAHIRAN BALITA ANAK (0-4 TAHUN)",
+      "rows": 13,
+      "tahun": [
+        "2025"
+      ]
+    }
+  },
+  "elapsed_sec": 739.1
+}

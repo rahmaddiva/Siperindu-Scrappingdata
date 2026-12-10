@@ -1,0 +1,230 @@
+[
+  {
+    "kode": "9",
+    "nama": "FERTILITAS TOTAL/TFR"
+  },
+  {
+    "kode": "10",
+    "nama": "ASFR 15-19"
+  },
+  {
+    "kode": "56",
+    "nama": "PROPORSI KEBUTUHAN KB YANG TERPENUHI MENURUT ALAT/CARA KB MODERN"
+  },
+  {
+    "kode": "18",
+    "nama": "ANGKA KEMATIAN IBU"
+  },
+  {
+    "kode": "19",
+    "nama": "ANGKA KEMATIAN BAYI"
+  },
+  {
+    "kode": "20",
+    "nama": "PREVALENSI STUNTING (PENDEK DAN SANGAT PENDEK) PADA BALITA (%)"
+  },
+  {
+    "kode": "28",
+    "nama": "TINGKAT PENGANGGURAN TERBUKA"
+  },
+  {
+    "kode": "29",
+    "nama": "GINI RATIO"
+  },
+  {
+    "kode": "35",
+    "nama": "TINGKAT KEMISKINAN"
+  },
+  {
+    "kode": "44",
+    "nama": "ANGKA KEMATIAN BALITA"
+  },
+  {
+    "kode": "57",
+    "nama": "RATA-RATA LAMA SEKOLAH PENDUDUK USIA 15 TAHUN KE ATAS (TAHUN)"
+  },
+  {
+    "kode": "58",
+    "nama": "ANGKA PARTISIPASI KASAR PENDIDIKAN TINGGI (%)"
+  },
+  {
+    "kode": "60",
+    "nama": "TINGKAT PARTISIPASI ANGKATAN KERJA PEREMPUAN"
+  },
+  {
+    "kode": "33",
+    "nama": "RUMAH TANGGA DENGANAAKSES HUNIAN LAYAK, TERJANGKAU, DAN BERKELANJUTAN"
+  },
+  {
+    "kode": "45",
+    "nama": "INDEKS PEMBANGUNAN KELUARGA (IBANGGA)"
+  },
+  {
+    "kode": "53",
+    "nama": "INDEKS LANSIA BERDAYA"
+  },
+  {
+    "kode": "67",
+    "nama": "RUMAH TANGGA DENGAN AKSES SANITASI AMAN (%)"
+  },
+  {
+    "kode": "68",
+    "nama": "INDEKS PENGASUHAN KELUARGA YANG MEMILIKI REMAJA"
+  },
+  {
+    "kode": "38",
+    "nama": "KEPADATAN PENDUDUK"
+  },
+  {
+    "kode": "39",
+    "nama": "MIGRASI RISEN NETTO"
+  },
+  {
+    "kode": "70",
+    "nama": "PERSENTASE KAMPUNG KELUARGA BERKUALITAS MANDIRI"
+  },
+  {
+    "kode": "49",
+    "nama": "CAKUPAN AKTA NIKAH"
+  },
+  {
+    "kode": "71",
+    "nama": "CAKUPAN (PERSENTASE) KEPEMILIKAN AKTA KELAHIRAN BALITA ANAK (0-4 TAHUN)"
+  },
+  {
+    "kode": "73",
+    "nama": "CAKUPAN (PERSENTASE) PENDUDUK YANG MEMILIKI AKTA KEMATIAN BAGI PENDUDUK YANG MENINGGAL"
+  },
+  {
+    "kode": "4",
+    "nama": "JUMLAH PENDUDUK"
+  },
+  {
+    "kode": "5",
+    "nama": "LAJU PERTUMBUHAN PENDUDUK"
+  },
+  {
+    "kode": "6",
+    "nama": "RASIO JENIS KELAMIN"
+  },
+  {
+    "kode": "7",
+    "nama": "RASIO KETERGANTUNGAN"
+  },
+  {
+    "kode": "8",
+    "nama": "PROPORSI PENDUDUK LANSIA (USIA 60 TAHUN KEATAS)"
+  },
+  {
+    "kode": "11",
+    "nama": "TAHAPAN BONUS DEMOGRAFI"
+  },
+  {
+    "kode": "12",
+    "nama": "ANGKA PEMAKAIAN KONTRASEPSI MODERN CPR"
+  },
+  {
+    "kode": "13",
+    "nama": "PREVALENSI PEMAKAIAN MKJP"
+  },
+  {
+    "kode": "14",
+    "nama": "UNMET NEED"
+  },
+  {
+    "kode": "15",
+    "nama": "MEDIAN UMUR KAWIN PERTAMA"
+  },
+  {
+    "kode": "16",
+    "nama": "DCR (ANGKA PUTUS PAKAI KB)"
+  },
+  {
+    "kode": "17",
+    "nama": "ANGKA HARAPAN HIDUP"
+  },
+  {
+    "kode": "23",
+    "nama": "PARTISIPASI SEKOLAH 7-12"
+  },
+  {
+    "kode": "24",
+    "nama": "PARTISIPASI SEKOLAH 13-15"
+  },
+  {
+    "kode": "25",
+    "nama": "PARTISIPASI SEKOLAH 16-18"
+  },
+  {
+    "kode": "26",
+    "nama": "RATA-RATA LAMA SEKOLAH PENDUDUK USIA 25 TAHUN KEATAS"
+  },
+  {
+    "kode": "30",
+    "nama": "INDEKS PEMBANGUNAN GENDER"
+  },
+  {
+    "kode": "31",
+    "nama": "INDEKS PEMBERDAYAAN GENDER"
+  },
+  {
+    "kode": "32",
+    "nama": "PERSENTASE PEREMPUAN DI PARLEMEN"
+  },
+  {
+    "kode": "34",
+    "nama": "AKSES TERHADAP AIR MINUM LAYAK"
+  },
+  {
+    "kode": "36",
+    "nama": "PERSENTASE PENDUDUK MISKIN EKSTREM"
+  },
+  {
+    "kode": "37",
+    "nama": "PERSENTASE PENDUDUK PERKOTAAN (URBANISASI)"
+  },
+  {
+    "kode": "40",
+    "nama": "MIGRASI SEUMUR HIDUP NETTO"
+  },
+  {
+    "kode": "42",
+    "nama": "CAKUPAN AKTA KELAHIRAN (USIA 0-17 TAHUN)"
+  },
+  {
+    "kode": "43",
+    "nama": "INDEKS PEMBANGUNAN MANUSIA (IPM)"
+  },
+  {
+    "kode": "46",
+    "nama": "ANGKA KELAHIRAN KASAR"
+  },
+  {
+    "kode": "47",
+    "nama": "AKSES TERHADAP SANITASI LAYAK"
+  },
+  {
+    "kode": "48",
+    "nama": "PERKAWINAN ANAK (% PEREMPUAN PERNAH KAWIN BERUMUR 20-24 YANG MENIKAH PADA USIA KURANG 18 TAHUN)"
+  },
+  {
+    "kode": "50",
+    "nama": "CAKUPAN JAMINAN KESEHATAN"
+  },
+  {
+    "kode": "51",
+    "nama": "IKIK (INDEKS KEPEDULIAN TERHADAP ISU KEPENDUDUKAN)"
+  },
+  {
+    "kode": "52",
+    "nama": "INDEKS PEMBANGUNAN BERWAWASAN KEPENDUDUKAN (IPBK) REFORMULASI"
+  },
+  {
+    "kode": "54",
+    "nama": "INDEKS KERENTANAN KELUARGA"
+  },
+  {
+    "kode": "55",
+    "nama": "INDEKS PEMBANGUNAN BERWAWASAN KEPENDUDUKAN (IPBK)"
+  }
+]

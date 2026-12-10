@@ -1,0 +1,433 @@
+{
+  "judul": "CAPAIAN INDIKATOR PROVINSI KALIMANTAN SELATAN",
+  "pilar": [
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "jumlah_indikator": "13",
+      "skor_pilar": "8"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "jumlah_indikator": "16",
+      "skor_pilar": "7"
+    },
+    {
+      "pilar": "PEMBANGUNAN KELUARGA",
+      "jumlah_indikator": "7",
+      "skor_pilar": "2"
+    },
+    {
+      "pilar": "PENATAAN PERSEBARAN & PENGARAHAN MOBILITAS PENDUDUK",
+      "jumlah_indikator": "4",
+      "skor_pilar": ""
+    },
+    {
+      "pilar": "PENATAAN ADMINISTRASI KEPENDUDUKAN",
+      "jumlah_indikator": "1",
+      "skor_pilar": "1"
+    },
+    {
+      "pilar": "INDEKS KOMPOSIT KEPENDUDUKAN",
+      "jumlah_indikator": "3",
+      "skor_pilar": "2"
+    }
+  ],
+  "indikator": [
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "1",
+      "indikator": "Prevalensi Pemakaian MKJP",
+      "capaian": "12.8",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25",
+      "status": "awas"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "2",
+      "indikator": "Tahapan Bonus Demografi",
+      "capaian": "Tahap Pra-Bonus Demografi",
+      "tahun": "2024",
+      "sumber": "Proyeksi Penduduk",
+      "status": "waspada"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "3",
+      "indikator": "Fertilitas Total/TFR",
+      "capaian": "2.29",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "4",
+      "indikator": "ASFR 15-19",
+      "capaian": "23.6",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "5",
+      "indikator": "Laju Pertumbuhan Penduduk",
+      "capaian": "1.26",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "6",
+      "indikator": "Rasio Jenis Kelamin",
+      "capaian": "102.18",
+      "tahun": "2025",
+      "sumber": "Proyeksi Penduduk (BPS)",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "7",
+      "indikator": "Proporsi Penduduk Lansia (Usia 60 Tahun Keatas)",
+      "capaian": "10.23",
+      "tahun": "2025",
+      "sumber": "BPS (Proyeksi Penduduk)",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "8",
+      "indikator": "Unmet Need",
+      "capaian": "8.2",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "9",
+      "indikator": "Median Umur Kawin Pertama",
+      "capaian": "20.5",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "10",
+      "indikator": "DCR (Angka Putus Pakai KB)",
+      "capaian": "29.1",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "11",
+      "indikator": "Rasio Ketergantungan",
+      "capaian": "47.16",
+      "tahun": "2025",
+      "sumber": "Proyeksi Penduduk (BPS)",
+      "status": ""
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "12",
+      "indikator": "Angka Pemakaian Kontrasepsi Modern CPR",
+      "capaian": "71.4",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25",
+      "status": ""
+    },
+    {
+      "pilar": "PENGENDALIAN KUANTITAS PENDUDUK",
+      "no": "13",
+      "indikator": "Angka Kelahiran Kasar",
+      "capaian": "16.94",
+      "tahun": "2025",
+      "sumber": "SUPAS",
+      "status": ""
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "1",
+      "indikator": "Angka Kematian Ibu",
+      "capaian": "224",
+      "tahun": "2022",
+      "sumber": "SP2020 LF",
+      "status": "waspada"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "2",
+      "indikator": "Partisipasi Sekolah 13-15",
+      "capaian": "93.82",
+      "tahun": "2025",
+      "sumber": "Susenas",
+      "status": "waspada"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "3",
+      "indikator": "Persentase Perempuan di Parlemen",
+      "capaian": "20",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": "waspada"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "4",
+      "indikator": "Angka Harapan Hidup",
+      "capaian": "74.49",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "5",
+      "indikator": "Partisipasi Sekolah 7-12",
+      "capaian": "99.14",
+      "tahun": "2025",
+      "sumber": "Susenas",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "6",
+      "indikator": "Partisipasi Sekolah 16-18",
+      "capaian": "75.16",
+      "tahun": "2025",
+      "sumber": "Susenas",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "7",
+      "indikator": "Rata-rata Lama Sekolah Penduduk Usia 25 Tahun Keatas",
+      "capaian": "8.62",
+      "tahun": "2024",
+      "sumber": "BPS",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "8",
+      "indikator": "Indeks Pembangunan Gender",
+      "capaian": "90.55",
+      "tahun": "2024",
+      "sumber": "BPS",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "9",
+      "indikator": "Persentase Penduduk Miskin Ekstrem",
+      "capaian": "0.47",
+      "tahun": "2023",
+      "sumber": "P3KE",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "10",
+      "indikator": "Indeks Pembangunan Manusia (IPM)",
+      "capaian": "76.1",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "11",
+      "indikator": "Angka Kematian Bayi",
+      "capaian": "14.7",
+      "tahun": "2025",
+      "sumber": "SUPAS",
+      "status": ""
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "12",
+      "indikator": "Tingkat Pengangguran Terbuka",
+      "capaian": "4.16",
+      "tahun": "2025",
+      "sumber": "Sakernas",
+      "status": ""
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "13",
+      "indikator": "Gini Ratio",
+      "capaian": "0.287",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": ""
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "14",
+      "indikator": "Persentase Penduduk Miskin",
+      "capaian": "3.84",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": ""
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "15",
+      "indikator": "Angka Kematian Balita",
+      "capaian": "17.15",
+      "tahun": "2025",
+      "sumber": "SUPAS",
+      "status": ""
+    },
+    {
+      "pilar": "PENINGKATAN KUALITAS PENDUDUK",
+      "no": "16",
+      "indikator": "Indeks Pemberdayaan Gender",
+      "capaian": "75.01",
+      "tahun": "2024",
+      "sumber": "BPS",
+      "status": ""
+    },
+    {
+      "pilar": "PEMBANGUNAN KELUARGA",
+      "no": "1",
+      "indikator": "Akses Terhadap Air Minum Layak",
+      "capaian": "78.27",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": "awas"
+    },
+    {
+      "pilar": "PEMBANGUNAN KELUARGA",
+      "no": "2",
+      "indikator": "Prevalensi Stunting",
+      "capaian": "22.9",
+      "tahun": "2024",
+      "sumber": "SSGI 2024",
+      "status": "waspada"
+    },
+    {
+      "pilar": "PEMBANGUNAN KELUARGA",
+      "no": "3",
+      "indikator": "Cakupan Jaminan Kesehatan",
+      "capaian": "73.63",
+      "tahun": "2024",
+      "sumber": "Susenas",
+      "status": "waspada"
+    },
+    {
+      "pilar": "PEMBANGUNAN KELUARGA",
+      "no": "4",
+      "indikator": "Persentase Rumah Layak Huni",
+      "capaian": "63.4",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": "baik"
+    },
+    {
+      "pilar": "PEMBANGUNAN KELUARGA",
+      "no": "5",
+      "indikator": "Akses Terhadap Sanitasi Layak",
+      "capaian": "86.8",
+      "tahun": "2025",
+      "sumber": "BPS",
+      "status": "baik"
+    },
+    {
+      "pilar": "PEMBANGUNAN KELUARGA",
+      "no": "6",
+      "indikator": "Indeks Pembangunan Keluarga (iBangga)",
+      "capaian": "68.9",
+      "tahun": "2025",
+      "sumber": "Pendataan Keluarga 25",
+      "status": ""
+    },
+    {
+      "pilar": "PEMBANGUNAN KELUARGA",
+      "no": "7",
+      "indikator": "Perkawinan Anak (% Perempuan Pernah Kawin Berumur 20-24 yang Menikah Pada Usia Kurang 18 Tahun)",
+      "capaian": "7.8",
+      "tahun": "2024",
+      "sumber": "BPS",
+      "status": ""
+    },
+    {
+      "pilar": "PENATAAN PERSEBARAN & PENGARAHAN MOBILITAS PENDUDUK",
+      "no": "1",
+      "indikator": "Migrasi Seumur Hidup Netto",
+      "capaian": "4.40",
+      "tahun": "2022",
+      "sumber": "SP2020 LF",
+      "status": ""
+    },
+    {
+      "pilar": "PENATAAN PERSEBARAN & PENGARAHAN MOBILITAS PENDUDUK",
+      "no": "2",
+      "indikator": "Persentase Penduduk Perkotaan (Urbanisasi)",
+      "capaian": "50.15",
+      "tahun": "2024",
+      "sumber": "BPS",
+      "status": "baik"
+    },
+    {
+      "pilar": "PENATAAN PERSEBARAN & PENGARAHAN MOBILITAS PENDUDUK",
+      "no": "3",
+      "indikator": "Migrasi Risen Netto",
+      "capaian": "0.15",
+      "tahun": "2022",
+      "sumber": "SP2020 LF",
+      "status": ""
+    },
+    {
+      "pilar": "PENATAAN PERSEBARAN & PENGARAHAN MOBILITAS PENDUDUK",
+      "no": "4",
+      "indikator": "Kepadatan Penduduk",
+      "capaian": "118",
+      "tahun": "2026",
+      "sumber": "BPS",
+      "status": ""
+    },
+    {
+      "pilar": "PENATAAN ADMINISTRASI KEPENDUDUKAN",
+      "no": "1",
+      "indikator": "Cakupan Akta Kelahiran (Usia 0-17 Tahun)",
+      "capaian": "96.48",
+      "tahun": "2025",
+      "sumber": "Susenas",
+      "status": "baik"
+    },
+    {
+      "pilar": "INDEKS KOMPOSIT KEPENDUDUKAN",
+      "no": "1",
+      "indikator": "IKIK (Indeks Kepedulian terhadap Isu Kependudukan)",
+      "capaian": "56.31",
+      "tahun": "2025",
+      "sumber": "Laporan IKIK",
+      "status": "waspada"
+    },
+    {
+      "pilar": "INDEKS KOMPOSIT KEPENDUDUKAN",
+      "no": "2",
+      "indikator": "INDEKS PEMBANGUNAN BERWAWASAN KEPENDUDUKAN (IPBK) REFORMULASI",
+      "capaian": "64.7",
+      "tahun": "2026",
+      "sumber": "LAPORAN IPBK",
+      "status": "baik"
+    },
+    {
+      "pilar": "INDEKS KOMPOSIT KEPENDUDUKAN",
+      "no": "3",
+      "indikator": "INDEKS PEMBANGUNAN BERWAWASAN KEPENDUDUKAN (IPBK)",
+      "capaian": "64.9",
+      "tahun": "2024",
+      "sumber": "Laporan IPBK",
+      "status": "baik"
+    }
+  ]
+}

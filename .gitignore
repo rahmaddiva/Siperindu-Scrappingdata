@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Scrapling browser cache / patchright
+.ms-playwright/
+.camoufox/
+
+# Local scratch & logs
+.tmp/
+*.log
+
+# Generated data (keep the folder, ignore contents)
+data/**/raw/

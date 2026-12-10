@@ -1,0 +1,51 @@
+indikator_kode,indikator,pilar,arah,komposit_dikeluarkan
+4,Jumlah Penduduk,Pengelolaan Kuantitas Penduduk,neutral,False
+5,Laju Pertumbuhan,Pengelolaan Kuantitas Penduduk,neutral,False
+6,Rasio Jenis Kelamin,Pengelolaan Kuantitas Penduduk,neutral,False
+7,Rasio Ketergantungan,Pengelolaan Kuantitas Penduduk,down,False
+8,Proporsi Lansia,Pengelolaan Kuantitas Penduduk,neutral,False
+9,TFR,Pengelolaan Kuantitas Penduduk,neutral,False
+10,ASFR 15-19,Pengelolaan Kuantitas Penduduk,down,False
+11,Tahapan Bonus Demografi,Pengelolaan Kuantitas Penduduk,neutral,False
+12,CPR Modern,Pengelolaan Kuantitas Penduduk,up,False
+13,MKJP,Pengelolaan Kuantitas Penduduk,up,False
+14,Unmet Need,Pengelolaan Kuantitas Penduduk,down,False
+15,Median Umur Kawin 1,Pengelolaan Kuantitas Penduduk,up,False
+16,DCR Putus KB,Pengelolaan Kuantitas Penduduk,down,False
+17,Harapan Hidup,Peningkatan Kualitas Penduduk,up,False
+19,Kematian Bayi,Peningkatan Kualitas Penduduk,down,False
+20,Stunting,Peningkatan Kualitas Penduduk,down,False
+23,Partisipasi Sekolah 7-12,Peningkatan Kualitas Penduduk,up,False
+24,Partisipasi Sekolah 13-15,Peningkatan Kualitas Penduduk,up,False
+25,Partisipasi Sekolah 16-18,Peningkatan Kualitas Penduduk,up,False
+26,Rata-rata Lama Sekolah,Peningkatan Kualitas Penduduk,up,False
+28,Pengangguran Terbuka,Peningkatan Kualitas Penduduk,down,False
+29,Gini Ratio,Peningkatan Kualitas Penduduk,down,False
+30,Indeks Pemb. Gender,Peningkatan Kualitas Penduduk,up,True
+31,Indeks Pemberdayaan Gender,Peningkatan Kualitas Penduduk,up,True
+32,Perempuan di Parlemen,Peningkatan Kualitas Penduduk,up,False
+33,Hunian Layak,Pembangunan Keluarga,up,False
+34,Air Minum Layak,Peningkatan Kualitas Penduduk,up,False
+35,Kemiskinan,Peningkatan Kualitas Penduduk,down,False
+36,Miskin Ekstrem,Peningkatan Kualitas Penduduk,down,False
+37,Urbanisasi,Penataan Persebaran & Pengarahan Mobilitas Penduduk,neutral,False
+38,Kepadatan Penduduk,Penataan Persebaran & Pengarahan Mobilitas Penduduk,neutral,False
+39,Migrasi Risen Netto,Penataan Persebaran & Pengarahan Mobilitas Penduduk,neutral,False
+40,Migrasi Seumur Hidup Netto,Penataan Persebaran & Pengarahan Mobilitas Penduduk,neutral,False
+42,Akta Kelahiran 0-17,Penataan Administrasi Kependudukan,up,False
+43,IPM,Peningkatan Kualitas Penduduk,up,True
+44,Kematian Balita,Peningkatan Kualitas Penduduk,down,False
+45,Indeks Pemb. Keluarga,Pembangunan Keluarga,up,False
+46,Angka Kelahiran Kasar,Pengelolaan Kuantitas Penduduk,neutral,False
+47,Sanitasi Layak,Peningkatan Kualitas Penduduk,up,False
+49,Cakupan Akta Nikah,Penataan Administrasi Kependudukan,up,False
+50,Cakupan Jaminan Kesehatan,Peningkatan Kualitas Penduduk,up,False
+51,IKIK,Pembangunan Keluarga,up,False
+52,IPBK,Peningkatan Kualitas Penduduk,up,True
+53,Indeks Lansia Berdaya,Pembangunan Keluarga,up,False
+54,Indeks Kerentanan Keluarga,Pembangunan Keluarga,down,False
+55,IPBK (2),Peningkatan Kualitas Penduduk,up,True
+56,KB Terpenuhi,Pengelolaan Kuantitas Penduduk,up,False
+70,Kampung KB Mandiri,Penataan Persebaran & Pengarahan Mobilitas Penduduk,up,False
+71,Akta Kelahiran Balita,Penataan Administrasi Kependudukan,up,False
+73,73,Penataan Administrasi Kependudukan,neutral,False
